@@ -6,7 +6,7 @@
 }
 
 <aside
-  class="fixed lg:sticky top-0 lg:top-16 z-40 h-full lg:h-[calc(100vh-4rem)] w-64 bg-white dark:bg-slate-900 border-r border-slate-200/80 dark:border-slate-800 p-4 flex flex-col justify-between transition-all duration-200 ease-in-out shrink-0"
+  class="fixed lg:sticky top-0 lg:top-16 z-40 lg:z-20 h-full lg:h-[calc(100vh-4rem)] w-64 bg-white dark:bg-slate-900 border-r border-slate-200/80 dark:border-slate-800 p-4 flex flex-col transition-all duration-200 ease-in-out shrink-0"
   [class.translate-x-0]="isOpen()"
   [class.-translate-x-full]="!isOpen()"
   [class.lg:translate-x-0]="true"
@@ -45,10 +45,5 @@
         </a>
       }
     </div>
-  </div>
-
-  <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800 text-xs text-slate-500 dark:text-slate-400">
-    <div class="font-semibold text-slate-700 dark:text-slate-200 mb-0.5">StayAdmin Rendszer</div>
-    <div class="text-[11px]">Szálláshely és foglalás kezelő</div>
   </div>
 </aside>
